@@ -140,6 +140,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Accruent Maintenance Connection Overlay](https://apis.io/overlays/accruent/accruent-maintenance-connection-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Accruent API Rules](https://apis.io/rules/accruent/accruent-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -148,17 +154,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Accruent Domain Security](https://apis.io/security/accruent/accruent-domain-security/)
 - [Accruent Trust Center](https://apis.io/security/accruent/accruent-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Accruent Plans Pricing](https://apis.io/plans/accruent/accruent-plans-pricing/)
+- [Accruent Price Estimates](https://apis.io/plans/accruent/accruent-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Accruent Rate Limits](https://apis.io/rate-limits/accruent/accruent-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Accruent Finops](https://apis.io/finops/accruent/accruent-finops/)
 
 ## Where to find this API
 
@@ -181,18 +194,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.1** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.7** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 35.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 47.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 92.1 |
+| Access clarity | 97.9 |
 
-**Agent readiness 22.3** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,8 +230,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accruent/](https://apis.io/providers/accruent/).
 
