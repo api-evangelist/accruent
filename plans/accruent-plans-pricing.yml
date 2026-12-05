@@ -1,0 +1,146 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.accruent.com/product-pricing
+sources:
+- https://www.accruent.com/product-pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed+licensed
+  method: page
+  read: '2026-10-28'
+  evidence: Cloud and on-premise deployments
+  managed_tier: For Professionals
+published: true
+note: Pricing page for Accruent business software (CMMS/EDMS/space). Prices described as indicative estimates
+  varying by final configuration; subscription and perpetual licensing with cloud and on-premise deployments
+  mentioned.
+plan_count: 8
+currency: USD
+plans:
+- name: Maintenance Connection – For Professionals
+  price_text: US $110 / user / month
+  price: 110
+  currency: USD
+  period: month
+  unit: user
+  included_quota: 3 or more users; minimum contract is 1 year; also US $1325 / user / year
+- name: Maintenance Connection – Mobile Add-on
+  price_text: US $58 / user / month
+  price: 58
+  currency: USD
+  period: month
+  unit: user
+  included_quota: Add-on offering with professional or enterprise license; also US $700 / user / year
+- name: Maintenance Connection – For Enterprise
+  price_text: Custom Quote
+  period: none
+  included_quota: 5 or more users; minimum contract is 1 year
+- name: RedEye Core
+  price_text: US $1,333 / month
+  price: 1333
+  currency: USD
+  period: month
+  included_quota: First 20,000 artifacts included; also US $16,000 / year
+  overage: Plus artifact costs; Additional artifacts charged with tiered pricing, reducing for larger
+    counts
+- name: RedEye Advanced
+  price_text: US $4,000 / month
+  price: 4000
+  currency: USD
+  period: month
+  included_quota: also US $48,000 / year
+  overage: Plus artifact costs
+- name: RedEye Enterprise
+  price_text: US $6,666 / month
+  price: 6666
+  currency: USD
+  period: month
+  included_quota: also US $80,000 / year
+  overage: Plus artifact costs
+- name: Accruent Space Intelligence Basic
+  price_text: US $833 / month
+  price: 833
+  currency: USD
+  period: month
+  included_quota: also US $10,000 / year
+  overage: Plus headcount costs
+- name: Accruent Space Intelligence Advanced
+  price_text: US $2,500 / month
+  price: 2500
+  currency: USD
+  period: month
+  included_quota: also US $30,000 / year
+  overage: Plus headcount costs
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Maintenance Connection – For Professionals
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Maintenance Connection – Mobile Add-on
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Maintenance Connection – For Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: RedEye Core
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: RedEye Advanced
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: RedEye Enterprise
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Accruent Space Intelligence Basic
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Accruent Space Intelligence Advanced
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
